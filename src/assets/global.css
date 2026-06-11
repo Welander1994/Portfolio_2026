@@ -1,0 +1,14 @@
+:root {
+    --ink-black: #001514ff;
+    --thistle: #d3bcc0ff;
+    --slate-grey: #63768dff;
+    --frosted-blue: #8ac6d0ff;
+    --frosted-blue-2: #b8f3ffff;
+}
+
+
+
+body {
+    background-color: var(--ink-black);
+    padding: 0 15vw;
+}
