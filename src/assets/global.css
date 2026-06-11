@@ -1,14 +1,29 @@
 :root {
-    --ink-black: #001514ff;
-    --thistle: #d3bcc0ff;
-    --slate-grey: #63768dff;
-    --frosted-blue: #8ac6d0ff;
-    --frosted-blue-2: #b8f3ffff;
+--Base: #1e1e2e;
+--Mantle: #181825;
+--Crust: #11111b;
+--borderColor: #313244;
+--Overlay1: #7f849c;
+--Text: #cdd6f4;
+--Lavender: #b4befe;
+--Mauve: #cba6f7;
+--Green: #a6e3a1;
+--Pink: #f38ba8;
+--Peach: #fab387;
+
+--mono: 'JetBrains Mono', monospace;
+--sans: 'Inter', sans-serif;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 
+    color: var(--Text);
+    font-family: var(--mono);
+}
 
 body {
-    background-color: var(--ink-black);
-    padding: 0 15vw;
+    background-color: var(--Base);
 }

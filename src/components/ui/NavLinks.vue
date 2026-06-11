@@ -15,14 +15,13 @@ defineProps(['to', 'label'])
 
 
 .nav-link {
-  padding: 0.5rem 1rem;
-  color: var(--frosted-blue);
+  margin: 0.5rem 1rem;
+  color: var(--Overlay1);
   text-decoration: none;
   transition: background-color 0.3s ease;
-  border: solid 1px var(--frosted-blue);
   
   &:hover {
-    color: var(--frosted-blue-2);
+    color: var(--Mauve);
   }
 }
 

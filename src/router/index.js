@@ -10,16 +10,16 @@ const router = createRouter({
       meta: { nav: true, label: 'Home', order: 1 },
     },
     {
-      path: '/about',
+      path: '/About',
       name: 'about',
       component: () => import('../views/AboutView.vue'),
-         meta: { nav: true, label: 'About', order: 2 },
+         meta: { nav: true, label: 'About', order: 3 },
     },
     {
-      path: '/test',
-      name: 'test',
-      component: () => import('../views/AboutView.vue'),
-         meta: { nav: true, label: 'test', order: 3 },
+      path: '/ComponentPlayground',
+      name: 'component-playground',
+      component: () => import('../views/ComponentPlayground.vue'),
+         meta: { nav: true, label: 'Component Playground', order: 2 },
     }
   ],
 })
