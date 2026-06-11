@@ -2,6 +2,8 @@
 import {ref} from 'vue';
 import { useNavItems } from '@/composables/useNavItems';
 import NavLink from '@/components/ui/NavLinks.vue';
+import BurgerMenu from '@/components/ui/burgerMenu.vue';
+import plusingNav from '@/components/ui/pulsingNav.vue';
 
 const { navItems } = useNavItems(); 
 const homeNavItem = [navItems.value.shift()];
@@ -13,19 +15,17 @@ const displayMenu = ref(false);
 <template>
       <nav>
         <div class="logo">
-          
-        <NavLink
+          <plusingNav
             v-for="item in homeNavItem"
             class="home"
             :key="item.path"
             :to="item.path"
             :label="item.label"
             :icon="item.icon"
-            @click="displayMenu = !displayMenu"
+            @click="displayMenu = false"
         />
-          <div class="burgerMenu" @click="displayMenu = !displayMenu">
-            text
-          </div>
+        
+          <BurgerMenu class="burgerMenu" :open="displayMenu" @click="displayMenu = !displayMenu" />
 
         </div>
         <div class="links" :class="{ 'show': !displayMenu }">
@@ -35,7 +35,7 @@ const displayMenu = ref(false);
             :to="item.path"
             :label="item.label"
             :icon="item.icon"
-            @click="displayMenu = !displayMenu"
+            @click="displayMenu = false"
         />
         </div>
   </nav>

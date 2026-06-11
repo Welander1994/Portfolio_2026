@@ -1,5 +1,5 @@
 <script setup lang="js">
-import Menu from '../../components/feature/AppMenu.vue';
+import Menu from '@/components/ui/AppMenu.vue';
 
 </script>
 <template>

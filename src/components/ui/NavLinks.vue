@@ -1,5 +1,5 @@
 <template>
-  <RouterLink :to="to" class="nav-link">
+  <RouterLink v-bind="$attrs" :to="to" class="nav-link">
 
     {{ label }}
   </RouterLink>

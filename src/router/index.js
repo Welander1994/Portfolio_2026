@@ -7,7 +7,7 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: () => import('../views/HomeView.vue'),
-      meta: { nav: true, label: 'Home', order: 1 },
+      meta: { nav: true, label: 'jacob@portfolio:~$', order: 1 },
     },
     {
       path: '/About',
